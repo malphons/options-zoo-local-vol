@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "local-vol",
+      "name": "Local Volatility",
+      "short_description": "Dupire's framework for extracting a state-dependent volatility surface consistent with all observed market prices. See how local vol varies with spot and time.",
+      "task": "volatility",
+      "subcategory": "surface",
+      "tags": ["local-vol", "dupire", "calibration"],
+      "year_introduced": 1994,
+      "key_paper": "Dupire (1994)",
+      "complexity": "advanced",
+      "use_cases": ["Exotic pricing", "Consistent with vanillas", "Forward volatility"],
+      "related_models": ["implied-vol", "heston"]
+    }
+  ]
+}
